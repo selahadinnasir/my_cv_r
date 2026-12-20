@@ -13,7 +13,7 @@ const Footer = () => {
     { icon: FaGithub, href: 'https://github.com/selahadinnasir/' },
     {
       icon: FaLinkedinIn,
-      href: 'https://www.linkedin.com/in/selahadinnasir-b73a832b3/',
+      href: 'https://www.linkedin.com/in/selahadin-nasir',
     },
   ];
 
